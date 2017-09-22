@@ -6,6 +6,9 @@ Run this script:
 
 
 `cd ~/`
+
 `git clone https://github.com/120GBSSD/jenkins-install-xenial.git`
+
 `chmod +x ~/jenkins-install-xenial/Ubuntu:16.04-Jenkins.sh`
+
 `./Ubuntu:16.04-Jenkins.sh`

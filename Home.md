@@ -13,4 +13,4 @@ Run this script:
 
 `./Ubuntu:16.04-Jenkins.sh`
 
-This script will update & upgrade the system then install Jenkins including install keys, once the installation has completed it will return the Jenkins activation to the command line that you need to paste into the first window at youripaddress:8080
+This script will update & upgrade the system then install Jenkins including install keys, once the installation has completed it will return the Jenkins activation to the command line that you need to paste into the first window at 'youripaddress:8080' example 172.168.0.100:8080
